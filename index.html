@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171629">
+<title>ISHU — A Universe of Little Things ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--pink:#f5b9cb;--lilac:#c9b9f0;--cream:#fff7f3;--ink:#211b34;--gold:#f4dba8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#171629;color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 20%,#65405f 0,transparent 38%),radial-gradient(ellipse at 85% 75%,#383e6b 0,transparent 42%),linear-gradient(145deg,#171629,#28203c 55%,#171629)}
+h1,h2,h3,.serif,.poem{font-family:'Cormorant Garamond',serif}nav{position:fixed;z-index:10;top:0;width:100%;padding:17px 7%;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#171629e8,transparent);backdrop-filter:blur(8px)}
+.brand{font-size:11px;letter-spacing:3px;color:#ffd3df}.navright{font-size:10px;letter-spacing:2px;color:#cdbbd8}
+section{max-width:1100px;margin:auto;padding:100px 8%;position:relative}.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding-top:120px}
+.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#efb7ce}
+h1{font-size:clamp(5rem,15vw,10rem);font-weight:500;line-height:.76;letter-spacing:-5px;margin:30px 0;background:linear-gradient(120deg,#fff8f2,#f4b7d0 50%,#c9c2ff);-webkit-background-clip:text;color:transparent;text-shadow:0 15px 70px #e7a3d022}
+.hero p,.lead{max-width:650px;line-height:1.95;color:#e1d5e7;font-size:14px}.hero p{font-size:15px}.btn{border:1px solid #f4b9ce;background:#f4b9ce;color:#2b2039;border-radius:40px;padding:14px 23px;font-weight:700;cursor:pointer;margin:9px 5px;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #f4b9ce44}.ghost{background:transparent;color:#ffe4ed}
+.moon{position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff8e5,#f4d6e7 38%,#a68dbd 75%,transparent 76%);opacity:.11;filter:blur(1px);z-index:-1;box-shadow:0 0 100px #d4b4ff66}.spark{position:absolute;color:#f7c9d9;animation:twinkle 3s infinite alternate}.s1{left:12%;top:22%;font-size:25px}.s2{right:14%;top:30%;font-size:18px;animation-delay:1s}.s3{left:20%;bottom:19%;font-size:16px;animation-delay:2s}.s4{right:17%;bottom:23%;font-size:27px;animation-delay:.5s}@keyframes twinkle{to{opacity:.25;transform:scale(.7) rotate(30deg)}}
+.scroll{position:absolute;bottom:25px;font-size:9px;letter-spacing:3px;color:#c7b6cf}
+h2{font-size:clamp(2.8rem,6vw,4.4rem);font-weight:500;line-height:1;margin:14px 0 22px}.center{text-align:center}.divider{height:1px;width:170px;margin:35px auto;background:linear-gradient(90deg,transparent,#f1b8ce,transparent)}
+.paper{max-width:820px;margin:35px auto;padding:clamp(26px,5vw,58px);background:linear-gradient(135deg,#fff8f2,#f3e3f0);color:#49374f;border-radius:4px;box-shadow:0 30px 80px #07061388;position:relative;transform:rotate(.35deg)}.paper:after{content:"♡";position:absolute;right:25px;top:12px;color:#cf86a6;font-size:30px}.paper p{font:21px/1.7 'Cormorant Garamond',serif;margin:0 0 15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}.tile{padding:25px 22px;border:1px solid #f6c6d522;border-radius:18px;background:#ffffff09;min-height:185px;backdrop-filter:blur(8px);transition:.3s}.tile:hover{transform:translateY(-6px);background:#ffffff12}.tile .ico{font-size:30px}.tile h3{font-size:27px;color:#ffd6e2;margin:12px 0 7px}.tile p{font-size:12px;color:#dfd1e1;line-height:1.8;margin:0}
+.poembox{max-width:740px;margin:35px auto;padding:38px 20px;border-radius:22px;border:1px solid #f3b9d433;background:linear-gradient(145deg,#34233fdd,#1d1c34dd);text-align:center}.poem{font-size:clamp(20px,3vw,27px);line-height:1.65;color:#ffe8ee}.poem small{display:block;font:10px 'DM Sans';letter-spacing:3px;color:#d5b7d5;margin-bottom:24px}
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}.gift{border:1px solid #f4bfd533;background:#ffffff09;border-radius:18px;padding:25px 14px;min-height:190px;text-align:center;cursor:pointer;transition:.25s}.gift:hover{transform:translateY(-6px);border-color:#f6b9d0}.gift span{font-size:44px}.gift h3{font-size:25px;margin:10px 0 4px;color:#ffdae5}.gift p{font-size:12px;color:#d8c9dc;line-height:1.7}
+.secretbox{max-width:780px;margin:30px auto;padding:40px 25px;border-radius:24px;background:linear-gradient(130deg,#f1b7cb,#d0c1f2);color:#30213a;text-align:center}.secretbox h2{font-size:3rem}.secretbox p{line-height:1.8}.hidden{display:none;font:25px/1.6 'Cormorant Garamond';margin:22px auto 0;max-width:620px}
+.timeline{max-width:720px;margin:35px auto;display:grid;gap:12px}.moment{display:grid;grid-template-columns:45px 1fr;gap:14px;align-items:start;padding:18px;border-left:1px solid #e9afc7;background:#ffffff08;border-radius:0 14px 14px 0}.moment b{font-family:'Cormorant Garamond';font-size:25px;color:#ffd5e2}.moment p{margin:2px 0;color:#ddcddd;font-size:13px;line-height:1.8}
+footer{text-align:center;padding:70px 20px 85px;color:#d1bfd7;font-size:11px;letter-spacing:1px}footer .sign{font:36px 'Cormorant Garamond';color:#ffdce6;letter-spacing:0}
+#petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:8}.petal{position:absolute;top:-30px;animation:fall linear forwards;color:#f7c5d7;text-shadow:0 0 12px #f6a6c5}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(700deg);opacity:.08}}
+#modal{display:none;position:fixed;z-index:30;inset:0;background:#0d0b1ddd;align-items:center;justify-content:center;padding:20px}.modal{max-width:520px;width:100%;background:#fff5f2;color:#49364c;border-radius:20px;padding:35px;text-align:center}.modal h2{font-size:42px}.modal p{font:23px/1.55 'Cormorant Garamond'}
+@media(max-width:700px){section{padding:82px 7%}.grid,.gifts{grid-template-columns:1fr}.tile{min-height:0}.navright{display:none}.paper p{font-size:19px}.hero{min-height:95vh}}
+</style></head>
+<body><div id="petals"></div>
+<nav><div class="brand">✧ A SMALL UNIVERSE FOR ISHU</div><div class="navright">A NEW YEAR NOTE · 2027</div></nav>
+<section class="hero"><div class="moon"></div><span class="spark s1">✧</span><span class="spark s2">♡</span><span class="spark s3">✦</span><span class="spark s4">✧</span>
+<div class="eyebrow">For the girl who makes ordinary moments feel special</div><h1>ISHU<span style="color:#f3b8cf">.</span></h1>
+<p>Some people arrive like a quiet little plot twist — and suddenly, the world has a new favourite thought. This page is a tiny New Year surprise for one such person. No ordinary greeting could possibly say it all.</p>
+<div style="margin-top:22px"><button class="btn" onclick="document.getElementById('letter').scrollIntoView()">Begin your surprise ♡</button><button class="btn ghost" onclick="petalBurst()">Make it rain magic ✨</button></div><div class="scroll">A LITTLE FURTHER · THERE'S MORE ↓</div></section>
+
+<section id="letter"><div class="center"><div class="eyebrow">01 · A letter from a faraway heart</div><h2>Hey, beautiful human.</h2><p class="lead" style="margin:auto">If I could put a whole year of affection into one letter, it might look a little like this.</p></div>
+<div class="paper">
+<p>Dear Ishu,</p><p>Happy New Year, you lovely human. ♡</p>
+<p>First of all, I hope you are smiling right now. And if you're not, then consider this page a tiny attempt to steal one smile from you. I made this because a simple “Happy New Year” felt way too small for someone who means this much to me.</p>
+<p>I don't know how you do it, but you have this way of staying in my thoughts even when we're busy doing completely different things. Sometimes it's a random memory, sometimes a song, sometimes just a little moment when I wish I could tell you something right away. Distance is honestly such a dramatic third character in our story — always standing between places, but never quite managing to stop a thought from reaching you.</p>
+<p>I want you to know how genuinely special you are. You're beautiful, yes — ridiculously pretty, actually — but it's not only about your face or your smile. It's the whole Ishu package: your personality, your little expressions, your way of speaking, the things that make you laugh, and all those tiny details that make you exactly you. You have no idea how easily you can make a moment brighter just by being part of it.</p>
+<p>And I love you. You already know that, so I'm not going to pretend this is some shocking plot twist. I just want to say it in a way that feels gentle and honest. I don't expect you to respond in a certain way, and you never have to carry the weight of my feelings. I simply wanted you to know that you matter to me — a lot. I'm happy that you exist, and I'm grateful that life let me know you.</p>
+<p>I hope this year is kind to you. I hope you get the opportunities you've been waiting for, the confidence to try the things that scare you, the courage to leave behind what hurts, and the happiness you sometimes forget to ask for. I hope you laugh until your cheeks hurt, discover new favourite songs, eat delicious food, take pretty pictures, have peaceful nights, and collect memories that make your heart feel full.</p>
+<p>And for us? I hope we get more conversations, more silly moments, more random updates, more laughter, more “you won't believe what happened” stories, and more chances to make the distance feel less powerful. Maybe someday, a screen won't have to be the place where our hellos happen. Until then, I'll keep sending affection through words, playlists, wishes, and little surprises like this one.</p>
+<p>Please don't ever forget to be proud of yourself, Ishu. You're allowed to rest. You're allowed to change your mind. You're allowed to take your time. You don't have to be perfect to be wonderful. I hope you see yourself with even a fraction of the fondness that the people who care about you see in you.</p>
+<p>So here's to another year of you being you. Keep glowing, keep growing, keep being adorable, and please keep that beautiful smile safe. The world is lucky to have you in it.</p>
+<p>With a whole lot of affection,<br><b>Someone who is very glad you're here. ♡</b></p>
+</div></section>
+
+<section><div class="center"><div class="eyebrow">02 · A few reminders for you</div><h2>In case you ever forget…</h2><p class="lead" style="margin:auto">Save these somewhere in that pretty head of yours, okay?</p></div>
+<div class="grid">
+<div class="tile"><div class="ico">🌷</div><h3>You are beautiful</h3><p>Not just “nice picture” beautiful. The kind of beautiful that makes someone pause, smile, and quietly think, wow. That's Ishu.</p></div>
+<div class="tile"><div class="ico">✨</div><h3>You are rare</h3><p>There is only one you. No copy, no replacement, no alternate version. Your little quirks are part of the magic.</p></div>
+<div class="tile"><div class="ico">🦋</div><h3>You are growing</h3><p>You don't have to have everything figured out. Every small step counts, even the ones nobody else sees.</p></div>
+<div class="tile"><div class="ico">💌</div><h3>You are appreciated</h3><p>Your presence matters. Your words matter. Even the smallest interaction can leave a warm little mark on someone's day.</p></div>
+<div class="tile"><div class="ico">🌙</div><h3>You deserve softness</h3><p>May life be gentle with you. May you find people who listen, understand, respect you, and make you feel at ease.</p></div>
+<div class="tile"><div class="ico">💗</div><h3>You are loved</h3><p>In a sincere, no-pressure, cheering-for-you kind of way. I hope you never mistake distance for a lack of care.</p></div>
+</div></section>
+
+<section><div class="center"><div class="eyebrow">03 · A poem with your name between the lines</div><h2>For Ishu, in every little universe</h2></div>
+<div class="poembox"><div class="poem"><small>星の向こうへ · BEYOND THE STARS</small>
+If I could borrow colours from the evening sky,<br>
+I'd paint a little sunrise where your dreams can fly.<br>
+I'd ask the softest breeze to carry this to you:<br>
+The world feels more enchanting because it has you too.<br><br>
+If distance were a river, I'd send a paper boat,<br>
+With every little kind wish that I have ever wrote.<br>
+It would sail through the quiet, past the silver moon,<br>
+And reach your window humming your favourite tune.<br><br>
+For you are more than pretty lights in midnight skies,<br>
+More than a lovely smile or two beautiful eyes.<br>
+You're every little detail that makes a person rare,<br>
+A thousand gentle reasons for a heart to stop and care.<br><br>
+So may the coming mornings bring a thousand shades of gold,<br>
+May every dream you whisper find the courage to unfold.<br>
+And when the year gets heavy, when the stars are out of view,<br>
+Remember there is someone sending warmest wishes to you.<br><br>
+No map can measure fondness, no miles can make it small;<br>
+This little poem is proof I wanted you to have it all. ♡
+</div></div></section>
+
+<section><div class="center"><div class="eyebrow">04 · Three little presents</div><h2>Choose a little something 🎀</h2><p class="lead" style="margin:auto">Tap the gifts. Each one has a wish tucked inside, made just for you.</p></div>
+<div class="gifts"><div class="gift" onclick="openGift(0)"><span>🎀</span><h3>A pocket of comfort</h3><p>For the days when you need a gentle reminder.</p></div><div class="gift" onclick="openGift(1)"><span>🌟</span><h3>A jar of wishes</h3><p>For every dream you haven't said out loud yet.</p></div><div class="gift" onclick="openGift(2)"><span>💌</span><h3>An invisible hug</h3><p>For when the distance feels a little too big.</p></div></div>
+</section>
+
+<section><div class="center"><div class="eyebrow">05 · A small collection of hopes</div><h2>Things I wish for you this year</h2><p class="lead" style="margin:auto">Not resolutions or pressure. Just beautiful possibilities.</p></div>
+<div class="timeline">
+<div class="moment"><b>01</b><p><strong>More reasons to smile.</strong><br>Unexpected good news, silly jokes, favourite people, and ordinary days that turn out lovely.</p></div>
+<div class="moment"><b>02</b><p><strong>Brave new beginnings.</strong><br>The confidence to start again, try something new, and believe you can do difficult things.</p></div>
+<div class="moment"><b>03</b><p><strong>Peace in your own company.</strong><br>Quiet mornings, restful nights, and the feeling that you are enough exactly as you are.</p></div>
+<div class="moment"><b>04</b><p><strong>Memories worth keeping.</strong><br>New places, favourite songs, good food, spontaneous laughter, and photos you'll love looking back at.</p></div>
+<div class="moment"><b>05</b><p><strong>All the affection you deserve.</strong><br>People who show up, words that feel sincere, and care that never makes you question your worth.</p></div>
+</div></section>
+
+<section><div class="secretbox"><div style="font-size:42px">🗝️</div><div class="eyebrow" style="color:#694a70">06 · A message tucked away</div><h2>One last little secret</h2><p>There is something I wanted to say without hiding it inside a joke.</p><button class="btn" onclick="showSecret()">Unlock my heart's little note ♡</button><div id="secret" class="hidden">Ishu, you mean more to me than I can fit into a website. I love you, and I'm grateful for you — not because I expect anything, but because knowing you has become something I genuinely treasure. I hope you always feel free, happy, safe, and celebrated. Whatever shape our story takes, I will always wish beautiful things for you. Thank you for being you. ♡</div></div></section>
+
+<section class="center"><div class="eyebrow">07 · The first page of a new year</div><h2>あけましておめでとう、ISHU！</h2><p class="lead" style="margin:0 auto">Akemashite omedetou — Happy New Year, Ishu! May 2027 be filled with soft mornings, bright chances, little adventures, deep laughter, and the kind of happiness that stays long after the moment passes.</p><div class="divider"></div><p style="font:clamp(24px,4vw,35px)/1.5 'Cormorant Garamond';color:#ffdae6">May your heart feel light,<br>your dreams feel close,<br>and your days feel loved. ♡</p><button class="btn" onclick="petalBurst();document.getElementById('wish').style.display='block'">Make one wish with me ✨</button><p id="wish" style="display:none;font:25px/1.6 'Cormorant Garamond';color:#ffd8e5">I hope this year gives you countless reasons to say, “I'm happy I didn't give up.” 🌸</p></section>
+<footer><div class="sign">For Ishu, always with affection. ♡</div><p>A little website, a lot of feelings, and one very special person in mind.</p><p>どこにいても、あなたの幸せを願っている。<br><span style="font-size:10px">Wherever you are, I'm wishing for your happiness.</span></p><div style="font-size:23px;margin-top:22px">✧ · ♡ · ✧</div></footer>
+<div id="modal" onclick="if(event.target===this)closeGift()"><div class="modal"><div id="gEmoji" style="font-size:42px">🎀</div><h2 id="gTitle">A little gift</h2><p id="gText"></p><button class="btn" onclick="closeGift()">I'll keep it ♡</button></div></div>
+<script>
+const gifts=[
+["🎀","A pocket of comfort","For any day that feels too loud: breathe slowly, unclench your jaw, drink some water, and remember you don't have to solve everything at once. Rest is allowed. Starting again is allowed. You are doing better than you think."],
+["🌟","A jar of wishes","I hope you get to do the things that make your eyes sparkle. I hope doors open, plans work out, and even the unexpected turns lead somewhere beautiful. Keep your dreams — they deserve a chance."],
+["💌","An invisible hug","Imagine a warm, safe hug crossing every mile between us. No need to say anything, no need to explain the day. Just a quiet reminder: you're cared about, you're important, and I hope tomorrow is kinder."]
+];
+function openGift(i){document.getElementById('gEmoji').textContent=gifts[i][0];document.getElementById('gTitle').textContent=gifts[i][1];document.getElementById('gText').textContent=gifts[i][2];document.getElementById('modal').style.display='flex'}
+function closeGift(){document.getElementById('modal').style.display='none'}
+function showSecret(){document.getElementById('secret').style.display='block';petalBurst()}
+function petalBurst(){for(let i=0;i<38;i++)makePetal(true)}
+function makePetal(b=false){let p=document.createElement('span');p.className='petal';p.textContent=['🌸','✿','❀','♡','✧'][Math.floor(Math.random()*5)];p.style.left=(b?30+Math.random()*40:Math.random()*100)+'%';p.style.fontSize=(12+Math.random()*18)+'px';p.style.animationDuration=(b?3+Math.random()*3:8+Math.random()*10)+'s';p.style.setProperty('--drift',(Math.random()*240-120)+'px');document.getElementById('petals').appendChild(p);setTimeout(()=>p.remove(),19000)}
+setInterval(()=>makePetal(),520);
+</script></body></html>
